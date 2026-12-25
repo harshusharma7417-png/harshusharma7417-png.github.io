@@ -152,3 +152,8 @@ dialog{margin:auto;width:min(560px,calc(100% - 32px));max-height:calc(100% - 32p
 dialog[open]{animation:rise .35s}
 dialog::backdrop{background:rgba(6,17,46,.7);backdrop-filter:blur(4px)}
 dialog dt{font-weight:700;margin-top:14px}dialog dd{color:var(--muted)}
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap');
+
+body {
+    font-family: 'Poppins', sans-serif;
+}
